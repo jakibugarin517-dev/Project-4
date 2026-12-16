@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSUN Map Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- left side is the quiz stuff, right side is the map -->
+    <main>
+        <section id="panel">
+            <h1>Map Quiz. Please double click on the map the location of:</h1>
+            <p id="stats">Time: <span id="timer">0.0</span>s | High score: <span id="best">none yet</span></p>
+            <ul id="log"></ul>
+            <h2 id="final"></h2>
+            <button id="restart" type="button">Play again</button>
+        </section>
+        <div id="map"></div>
+    </main>
+
+    <!-- jquery first, then my code, then google (it calls initMap) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&loading=async&callback=initMap" async></script>
+</body>
+</html>
